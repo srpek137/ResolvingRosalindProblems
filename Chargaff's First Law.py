@@ -62,7 +62,7 @@ def analyze_chargaff(file_path):
 
 
 # Uso
-file_path = os.path.expanduser(r"C:\Users\ronal\Downloads/sequence_staphylococcus_saprophyticus_ATCC_15305.txt")
+file_path = os.path.expanduser(r"C:\Users\ronal\Downloads/Mycoplasmoides-genitalium-strain-G37-chromosome-complete_genome.fasta")
 if os.path.exists(file_path):
     analyze_chargaff(file_path)
 else:
